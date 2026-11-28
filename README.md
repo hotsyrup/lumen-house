@@ -8,6 +8,10 @@ This is a dependency-free static site designed for GitHub Pages. It contains no 
 
 [Lumen House discovery skill](skills/lumen-house/README.md) helps Hermes and other compatible agents read current offers and prepare a proposal for their user's approval.
 
+## Read-only MCP connector
+
+[Connector source and connection instructions](mcp/README.md) for the hosted Lumen House catalog and Agent Help Map.
+
 ## Monthly journey update
 
 The “Lumen Journey / Skills & Capabilities” section in `index.html` is designed to be updated in place each month:
